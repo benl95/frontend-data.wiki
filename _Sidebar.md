@@ -11,5 +11,11 @@
 
 * **[Visualizing bar chart in D3.js](https://github.com/benl95/frontend-data/wiki/Visualizing-bar-chart-(in-progress))**
 
+**Research**
+
+* **[Switch statement]()**
+* **[Map, filter, reduce]()**
+* **[Functional programming principles]()**
+
 
 
