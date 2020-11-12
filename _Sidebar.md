@@ -15,7 +15,7 @@
 
 * **[Switch statement](https://github.com/benl95/frontend-data/wiki/Switch-statement)**
 * **[Map, filter, reduce](https://github.com/benl95/frontend-data/wiki/Map,-filter,-reduce)**
-* **[Functional programming principles]()**
+* **[Functional programming principles](https://github.com/benl95/frontend-data/wiki/Functional-programming-principles)**
 
 
 
