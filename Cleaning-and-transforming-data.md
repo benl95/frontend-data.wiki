@@ -146,6 +146,83 @@ Before merging the data all together I want to first merge the filtered columns 
 ]
 ```
 
+To merge arrays I wrote the following function:
+
+```js
+function mergeArray(mainArray, array1, array2, array3) {
+	return mainArray.map((val, idx) => ({
+		id: val,
+		vehicleType: array1[idx],
+		brand: array2[idx],
+		tradeName: array3[idx],
+	}));
+}
+```
+
+1. Create a function named `mergeArray` taking the arrays that need to be merged as the arguments. 
+2. Store the merged array in a new array using the `map()` method with a callback function that takes the value and index number of an entry as its argument. 
+3. Create properties for the values and store the values according to the property type. 
+
+This results in:
+
+```js
+[
+ {
+  id: '71SKDF',
+  fuel: 'Diesel',
+  co2Emission: 171,
+  emissionCode: 6
+ }
+]
+```
+
+When the second set of arrays is merged it is time to merge these two arrays into an array of objects that contains information of each registered car in the Netherlands. To do this I wrote the following function:
+
+```js
+function mergeDatasets(a, b) {
+	const carInfo = a;
+	const fuelInfo = b;
+
+	const result = carInfo.map((carInfo, i) => {
+		const fuelInfo = fuelInfo.find((carInfo) => carInfo.id === fuelInfo.id);
+		carInfo.fuelInfo = fuelInfo;
+		console.log(i);
+		return carInfo;
+	});
+	const matchedData = result.filter((x) => x.carInfo);
+	return matchedData;
+}
+```
+
+1. Create a function named `mergeDatasets` taking `a` and `b` as its arguments. 
+2. Assign variables to the passed arrays in the arguments
+3. Create variable `result` to store the value of the merged array. 
+4. Create a new array for the merged array using the `map()` method with a callback function that uses the `find()` method to find matches between the `id` to nest the correct fuelInfo array into the designated carInfo array.
+5. Assign the value of fuelInfo to carInfo.fuelInfo
+6. Return carInfo
+7. Store the results of the matched data into `matchedData` variable using the `filter()` method. 
+
+This will result in the following:
+
+```js
+[
+ {
+  id: '71SKDF',
+  vehicleType: 'Personenauto',
+  brand: 'Volkswagen',
+  tradeName: 'Polo'
+  fuelInfo: {
+    id: '71SKDF',
+    fuel: 'Benzine',
+    co2Emission: 171,  
+    emissionCode: 4
+  }
+ }
+]
+```
+
+
+
 
 
 
