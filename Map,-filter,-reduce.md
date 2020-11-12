@@ -1,6 +1,4 @@
-# Map, filter, reduce
-
-## Research on the map object
+## Research on the map method
 
 Just like filter the map method is another higher-order function. Just like filter it goes through an array, but unlike filter it doesn't throw the objects away instead it transforms them. An example below
 
