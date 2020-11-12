@@ -13,7 +13,7 @@
 
 **Research**
 
-* **[Switch statement]()**
+* **[Switch statement](https://github.com/benl95/frontend-data/wiki/Switch-statement)**
 * **[Map, filter, reduce]()**
 * **[Functional programming principles]()**
 
