@@ -1,5 +1,3 @@
-# Cleaning and transforming data 
-
 As described in the concept the datasets I will be using are the following:
 
 * [Registered_vehicles_fuel](https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen_brandstof/8ys7-d773)
