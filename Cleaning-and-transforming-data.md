@@ -120,7 +120,7 @@ function removeNaN(arr) {
 3. In the callback function use a `if` statement taking the `isNaN()` function as its condition to recognize if a value is NaN. When condition is met `return null`
 4. Return the converted values 
 
-## 5. Merge filtered columns into one array of objects (in progress)
+## 5. Merge filtered columns into one array of objects
 
 Before merging the data all together I want to first merge the filtered columns that belong to each dataset. This would create the two following array of objects once both combined:
 
