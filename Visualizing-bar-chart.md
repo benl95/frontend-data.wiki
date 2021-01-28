@@ -118,7 +118,7 @@ To actually create the rectangles for the barchart I use the `.join` method to c
 
 # Things I updated after the first assesment
 
-In the first assesment I managed to create a static barchart but the barchart wasn't interactive yet. For the re-examination I made the barchart interactive by coding a update pattern for the barchart. 
+In the first assesment I managed to create a static barchart but the barchart wasn't interactive yet. For the re-examination I made the barchart interactive by coding a update pattern for the barchart. I also added labels to the barchart to make it more clear. 
 
 # Sources
 
