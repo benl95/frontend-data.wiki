@@ -9,7 +9,7 @@
 
 **Visualizing data**
 
-* **[Visualizing bar chart in D3.js](https://github.com/benl95/frontend-data/wiki/Visualizing-bar-chart-(in-progress))**
+* **[Visualizing bar chart in D3.js](https://github.com/benl95/frontend-data/wiki/Visualizing-bar-chart)**
 
 **Research**
 
