@@ -120,3 +120,9 @@ To actually create the rectangles for the barchart I use the `.join` method to c
 
 In the first assesment I managed to create a static barchart but the barchart wasn't interactive yet. For the re-examination I made the barchart interactive by coding a update pattern for the barchart. 
 
+# Sources
+
+* [Making a Bar Chart with D3.js and SVG [Reloaded]](https://www.youtube.com/watch?v=NlBt-7PuaLk&ab_channel=CurranKelleher)
+* [Axis Labels in v6](https://bl.ocks.org/d3noob/f46a355d35077a7dc12f9a97aeb6bc5d)
+* Jonah Meijers - for helping me with the update pattern of the barchart. 
+
